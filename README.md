@@ -1,16 +1,14 @@
-## Hi there 👋
+# Bonjour, moi c'est Léa 👋
 
-<!--
-**Lea-Salvatore/Lea-Salvatore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je suis du genre à vouloir comprendre ce qui se passe derrière l'écran.
 
-Here are some ideas to get you started:
+Après plusieurs années dans la vente, la restauration et l'hôtellerie, je me forme à la cybersécurité chez Jedha et je prépare le titre Administrateur d'infrastructures sécurisées (AIS).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Je recherche un stage en réseau ou en infrastructure à partir d'avril 2027.**
+
+## Mes projets
+- [Analyse d'un journal de connexions](https://github.com/Lea-Salvatore/analyse-journal) : mon premier script Python, qui repère les échecs de connexion répétés
+- **Les Ateliers du Loir** (en préparation) : le réseau d'une PME fictive, à construire et à sécuriser
+
+## Ce que j'apprends
+Réseau · Linux · Windows · Python · Git · Gouvernance, et beaucoup d'autres choses
