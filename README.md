@@ -7,8 +7,7 @@ Après plusieurs années dans la vente, la restauration et l'hôtellerie, je me 
 **Je recherche un stage en réseau et infrastructure, pouvant démarrer entre avril et juin 2027.**
 
 ## Mes projets
+- [Les Ateliers du Loir](https://github.com/Lea-Salvatore/ateliers-du-loir) (en cours) : construire et sécuriser le réseau d'un studio 3D fictif
 - [Analyse d'un journal de connexions](https://github.com/Lea-Salvatore/analyse-journal) : mon premier script Python, qui repère les échecs de connexion répétés
-- **Les Ateliers du Loir** (en préparation) : le réseau d'une PME fictive, à construire et à sécuriser
-
 ## Ce que j'apprends
 Réseau · Linux · Windows · Python · Git · Gouvernance, et beaucoup d'autres choses
